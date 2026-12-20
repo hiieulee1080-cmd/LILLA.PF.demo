@@ -1,0 +1,8 @@
+import type { MetadataRoute } from "next";
+
+export default function robots(): MetadataRoute.Robots {
+  return {
+    rules: [{ userAgent: "*", disallow: process.env.NEXT_PUBLIC_ALLOW_INDEXING === "true" ? ["/admin", "/api", "/privacy", "/terms"] : "/" }],
+    sitemap: `${process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000"}/sitemap.xml`,
+  };
+}

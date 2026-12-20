@@ -1,0 +1,37 @@
+CLOUDS IN HEAVEN — HƯỚNG DẪN BẢN CẬP NHẬT
+
+BẢN NÀY ĐÃ THAY ĐỔI
+- Tên thương hiệu hiển thị: CLOUDS IN HEAVEN.
+- Mốc trạng thái hiện tại: ĐANG PHÁT TRIỂN · 2027.
+- Mốc 2030 chỉ còn là thời điểm thương mại hóa dự kiến, không phải cam kết.
+- Giữ nguyên ảnh bạn gửi tại public/images/editorial-first-study.png.
+- Ảnh người mẫu cũ ở trang chủ được crop để không thấy gương mặt; chỉ còn cổ, vai, bàn tay và chai nước hoa.
+- Các phần giới thiệu, câu chuyện, mô tả và lời mời nghiên cứu được viết lại theo giọng văn mềm, giàu hình ảnh hơn.
+- Giữ nguyên các khóa lưu dữ liệu cũ bắt đầu bằng lumea- để tránh làm mất dữ liệu demo đã có trong trình duyệt.
+
+ÂM THANH BÈO DẠT MÂY TRÔI
+- Đã đưa toàn bộ tệp âm thanh bạn gửi vào: public/audio/beo-dat-may-troi.mp3 (khoảng 3 phút 32 giây).
+- Nút LISTEN xuất hiện tự động ở góc dưới website; không cần thêm Environment Variable.
+- Khách phải tự nhấn mới phát; không tự động phát, không lặp lại; âm lượng mặc định 12% và tăng dần nhẹ trong khoảng 1,2 giây.
+- Khi chuyển trang, nhạc không tự khởi động lại.
+- Tệp được giữ nguyên, không cắt hoặc thay bản khác. Đây là bản phối phiên bản điện ảnh, piano nổi bật cùng lớp đệm không khí; không phải piano độc tấu thuần.
+- Trước khi mở công khai hoặc sử dụng thương mại, cần xác nhận quyền sử dụng chính bản ghi âm và bản phối này.
+
+CẬP NHẬT WEBSITE TRÊN VERCEL
+Tệp ZIP này là mã nguồn cập nhật, chưa tự động thay đổi website đang chạy.
+Bộ mã nguồn được dùng làm nền là tệp dự án gần nhất có sẵn trong thư viện hội thoại; chưa xác minh đây là đúng repository đang triển khai tại https://lumea-website-4.vercel.app.
+Vì vậy, trước khi thay thế mã nguồn live, cần xác nhận đúng GitHub repository đang được Vercel project đó theo dõi. Không tạo dự án Vercel mới hoặc ghi đè repository khác một cách vội vàng.
+
+KIỂM TRA
+- Đã kiểm tra cú pháp TypeScript/TSX cho 31 tệp.
+- Đã kiểm tra cú pháp CSS.
+- Đã xác nhận ảnh PNG được giữ nguyên byte-for-byte.
+- Chưa chạy được npm install / next build trong môi trường này do lệnh cài phụ thuộc hết thời gian; cần chạy npm install và npm run build sau khi lấy mã nguồn về máy trước khi triển khai.
+
+
+AM THANH NEN
+- Da them toan bo tep Beo dat may troi do ban gui.
+- Website tu dong thu phat khi khach mo trang, am luong nen 10%, tang am nhe trong khoang 2,4 giay.
+- Nhac phat mot lan den het bai, khong lap lai; khong hien nut bat/tat.
+- Luu y: Chrome, Safari va trinh duyet di dong co the chan am thanh tu phat neu khach chua tuong tac voi trang. Neu bi chan, nhac se tu bat dau o lan cham, nhan chuot hoac bam phim dau tien cua khach; khong co nut phat/tat. Website khong the vuot qua quy tac tu phat cua trinh duyet.
+- Truoc khi mo cong khai/thuong mai, hay xac nhan quyen su dung cua ban ghi am va ban phoi nay.
